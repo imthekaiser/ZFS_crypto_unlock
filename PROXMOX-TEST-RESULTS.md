@@ -164,5 +164,5 @@ dependency. The original script alone is not a reliable systemd success signal.
 
 Machine-readable evidence, including post-run ZFS properties, the three guest
 readbacks, actual boot units and service timing, is in
-[test-results/proxmox-2026-09-13.json](test-results/proxmox-2026-09-13.json).
+[proxmox-2026-09-13.json at dbfad21](https://github.com/imthekaiser/ZFS_crypto_unlock/blob/dbfad21dadd79b33dffe046b48c77d665e4afea7/test-results/proxmox-2026-09-13.json).
 Encryption key material and unrelated host/cluster inventory are excluded.
